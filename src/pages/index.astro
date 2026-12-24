@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base>
+  <h1>Endgame</h1>
+  <p>Your personal Steam completion tracker. Focus on finishing games instead of just listing them.</p>
+  <div class="card">
+    <h2>Quick start</h2>
+    <ol>
+      <li>Set <code>STEAM_API_KEY</code> and <code>STEAM_ID</code> in <code>.env</code></li>
+      <li>Open <a href="/library">Library</a> to sync your games</li>
+      <li>Tag status and add games to the <a href="/queue">Finish Queue</a></li>
+    </ol>
+  </div>
+  <p>Personal tags and notes stay in your browser (localStorage). Steam data is fetched on demand via serverless routes.</p>
+</Base>

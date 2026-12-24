@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import QueueView from '../components/QueueView.svelte';
+---
+<Base>
+  <h1>Finish Queue</h1>
+  <p>Games you're actively trying to finish (or that are close to done).</p>
+  <QueueView client:load />
+</Base>
